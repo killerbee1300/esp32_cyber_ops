@@ -1,0 +1,6 @@
+flask
+passlib
+flask-jwt-extended
+cryptography
+flask-limiter
+gunicorn
